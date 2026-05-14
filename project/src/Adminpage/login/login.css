@@ -1,0 +1,107 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.main {
+  height: auto;  
+  min-height: 100vh;
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+     background: linear-gradient(170deg, #5cf8ebff, #a7a9f5);
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+
+
+.logincontiner {
+  background: rgba(255, 255, 255, 0.15); /* transparent white */
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  padding: 2.5rem 2rem;
+  width: 43rem;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+  color: var(--secondary);
+
+  animation: fadeIn 0.5s ease;
+  transition: all 0.3s ease;
+
+
+
+}
+
+
+.logincontiner:hover {
+  
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.logincontiner h1 {
+  font-size: 2rem;
+  font-weight: 700;
+   color: var(--secondary) ;
+  margin-bottom: 1.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logincontiner p {
+  font-size: 1.3rem;
+   color: rgb(228, 222, 222) ;
+  margin-top: 1rem;
+}
+
+.logincontiner a {
+  color: var(--primary) ;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.logincontiner a:hover {
+  text-decoration: underline;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  
+  gap: 1.2rem;                      
+  width: 100%;
+}
+
+
+@media (max-width: 768px) {
+  .formGrid {
+    grid-template-columns: 1fr;     
+  }
+}
+ p span{
+  color:#043294;
+   text-decoration: none;
+}
+ p span:hover{
+  color: white;
+}

@@ -1,0 +1,40 @@
+.history-card{
+    max-width:900px;
+    margin:5rem 2rem;
+    padding:30px;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.history-card h2{
+    margin-bottom:20px;
+    color:#14a3a8;
+}
+
+.history-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.history-table th{
+    background:#07917aff;
+    color:white;
+    padding:12px;
+}
+
+.history-table td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+}
+
+.normal{
+    color:#33fa7c;
+    font-weight:600;
+}
+
+.danger{
+    color:#f76363;
+    font-weight:600;
+}

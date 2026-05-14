@@ -1,0 +1,32 @@
+.address{
+    width: 90%;
+    height: 6rem;
+ 
+    
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  color: #333;
+  background-color: rgba(255, 255, 255, 0.9);
+  transition: 0.2s ease;
+}
+.signupbg span{
+  color: #02c0b0ff
+}
+.genderbox{
+  color: rgba(235, 232, 232, 1);
+  font-size:23px;
+  
+
+}
+.genderbox input {
+margin-left:2rem;
+
+}
+
+.gen{
+  color: #fff;
+}

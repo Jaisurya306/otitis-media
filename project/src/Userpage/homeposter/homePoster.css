@@ -1,0 +1,46 @@
+.poster-container {
+  height: 90vh;
+  margin-top: 4rem;
+  position: absolute;
+  left: 15rem;
+  width: 70rem;
+  background: url("/poster.avif") no-repeat center center/contain;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.55);
+  padding: 60px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.title {
+  font-size: 42px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.start-btn {
+  padding: 14px 28px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #00b894;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background: #019875;
+  transform: scale(1.05);
+}

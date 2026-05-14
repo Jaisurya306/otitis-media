@@ -1,0 +1,61 @@
+.admin-card{
+width:100%;
+margin:auto;
+margin-top:9rem;
+margin-left: 5rem;
+background:rgb(241, 243, 243);
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.admin-card h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.patients-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.patients-table th{
+background:#1abc9c;
+color:white;
+padding:12px;
+}
+
+.patients-table td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+
+.status{
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+}
+
+.done{
+background:#d4edda;
+color:#155724;
+}
+
+.pending{
+background:#fff3cd;
+color:#856404;
+}
+
+.view-btn{
+background:#04818a;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.view-btn:hover{
+background:#2980b9;
+}

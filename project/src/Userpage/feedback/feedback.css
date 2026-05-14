@@ -1,0 +1,25 @@
+.radio-group {
+  display: flex;
+  gap: 20px;
+ 
+  margin: 10px 60px;
+}
+.cardfeed{
+  margin-left: 15rem;
+  margin-top: 6rem;
+   
+
+  
+}
+.cardfeed p{
+    color: teal;
+    font-weight: 500;
+}
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}

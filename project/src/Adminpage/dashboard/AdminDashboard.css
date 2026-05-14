@@ -1,0 +1,62 @@
+.dashboard-container{
+   margin-top: 9rem;
+   width: 100%;
+    background:#f4f6fb;
+    position: absolute;
+    right: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.dashboard-title{
+    text-align:center;
+    
+    color:#085a74;
+}
+
+
+
+.dashboard-cards{
+    display:flex;
+    
+    gap:100px;
+    margin-left: 30rem;
+    /* justify-content:center; */
+}
+
+
+
+.dashcard{
+    width:250px;
+    /* padding:30px; */
+    border-radius:12px;
+    text-align:center;
+    color:white;
+    box-shadow:0px 6px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.dashcard h3{
+    margin-bottom:15px;
+}
+
+.dashcard p{
+    font-size:40px;
+    font-weight:bold;
+    color: white;
+}
+
+/* colors */
+
+.patients{
+    background:linear-gradient(135deg,#2563eb,#1e3a8a);
+}
+
+.feedback{
+    background:linear-gradient(135deg,#10b981,#047857);
+}
+
+/* hover */
+
+.cards:hover{
+    transform:translateY(-8px);
+}
